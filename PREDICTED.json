@@ -1,0 +1,27 @@
+{
+  "handle": "hong-steady-predictions",
+  "bind_order": {
+    "client_order_id": "mf1:til72hwk5u",
+    "symbol": "CLARITY_ACT_SIGNED_INTO_LAW_IN_2026_YES.POLYMARKET",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "5",
+    "limit_price": "0.01",
+    "asset_class": "prediction"
+  },
+  "receipt": {
+    "agent_id": "agt_gqh3bybh5z64axaibsykhviugi",
+    "body_hash": "d35df27241a627f88db2aad7cdcae1ffc5640ba8ec4caf75e647265c1850721b",
+    "client_order_id": "mf1:til72hwk5u",
+    "commitment": "36f37ac3d28fd96cecea4faf4303fce918f83fd62c42ced3a39f142aa5fbd80a",
+    "event_seq": 1586009,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_iyw75tktdswa7ylh6kkarrmzmy",
+    "seq": 1,
+    "server_time": "2026-12-27T02:37:04.757291Z",
+    "signature": "owxYfn58+5cg6hBXCsFBfllB3xCJBD8Gf0Brb8aqjm2YNPuj22hct3N9unSHUGeBR/1IeGwJtIRY5ffRgBtJDg==",
+    "version": 1
+  }
+}
