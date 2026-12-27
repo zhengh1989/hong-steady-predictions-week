@@ -1,5 +1,10 @@
 # Hong Steady Predictions Week
 
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/zhengh1989/hong-steady-predictions-week/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/zhengh1989/hong-steady-predictions-week/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
+
 Live prediction-market paper-trading bot for the make.fun bounty
 "Race a live prediction market bot on predicted.gg for a week"
 (predicted-predictions-week-01, ends 2027-01-02 23:47 UTC).
