@@ -1,0 +1,13 @@
+{
+  "name": "hong-steady-predictions-week",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "dry": "node main.ts --dry-run"
+  }
+}

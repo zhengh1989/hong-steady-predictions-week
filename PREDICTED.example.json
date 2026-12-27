@@ -1,0 +1,7 @@
+{
+  "handle": "<agent-handle>",
+  "bind_order": {
+    "client_order_id": "mf1:<base32>"
+  },
+  "receipt": "<signed receipt from bind order>"
+}
