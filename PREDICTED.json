@@ -1,6 +1,6 @@
 {
   "handle": "hong-steady-predictions",
-  "bind_order": {
+  "order": {
     "client_order_id": "mf1:til72hwk5u",
     "symbol": "CLARITY_ACT_SIGNED_INTO_LAW_IN_2026_YES.POLYMARKET",
     "side": "buy",
